@@ -14,7 +14,7 @@ Usage: $this [-b bindir] [-d] [-q] [-n] [tag]
   -n turns on dry run mode
    [tag] is a tag from
    https://github.com/opentofu/opentofu/releases
-   If tag is missing, then v1.13.8 will be used.
+   If tag is missing, then v1.13.9 will be used.
 
 Environment variables:
   BINSTALLER_NO_PROGRESS=1   Disable progress indicators
@@ -493,7 +493,21 @@ EMBEDDED_CHECKSUMS="
 1.13.8:tofu_1.13.8_solaris_amd64.tar.gz:698537c7c49e33af06f0c0d3e67ef318a0d0c8415168ce05e823f9ad31025df5
 1.13.8:tofu_1.13.8_windows_386.tar.gz:d877cf11bd62e631fd07df01c1ee188c10b9561baa638885dc01547c94322bef
 1.13.8:tofu_1.13.8_windows_amd64.tar.gz:f395fda86d4a7e94db88a4da1a40e34e4b381e8f6a0cdf1fe9b1ca01db612d71
-1.13.8:tofu_1.13.8_windows_arm64.tar.gz:bf3d1a4106902c02c6650d2d08496b43e8e58801a85cc648fbd392a519fd6b61"
+1.13.8:tofu_1.13.8_windows_arm64.tar.gz:bf3d1a4106902c02c6650d2d08496b43e8e58801a85cc648fbd392a519fd6b61
+1.13.9:tofu_1.13.9_darwin_amd64.tar.gz:347e2e5a2cfe2f368829572d308b2e7c1e0486b20a1779090ff06360f7551e4f
+1.13.9:tofu_1.13.9_darwin_arm64.tar.gz:496f4c3064b5c3bff79174b3dae4faaf65a66774eb8e2bf074f895412c5f124f
+1.13.9:tofu_1.13.9_freebsd_386.tar.gz:6f67bd12731e8a09ab963118f86747d0b82f5a51216908eecb02f1e113048c4c
+1.13.9:tofu_1.13.9_freebsd_amd64.tar.gz:e3f48c71f9a722fc3460ab72456e235b0f3034d5b07afd10f0eed4b66d94aa1b
+1.13.9:tofu_1.13.9_freebsd_arm.tar.gz:fdc6c83e18d3cecfa0ae1bc26071abce4e4172d88edf110be0bb12f7c6d72440
+1.13.9:tofu_1.13.9_linux_386.tar.gz:d8e01fbcfce88dd51c2a3895b41a41ebd06a37ca8f48c9495f303d7de75df467
+1.13.9:tofu_1.13.9_linux_amd64.tar.gz:b34b327cc1ef07178207b6f2cd1f5276537d3e5b7be316500f6dac50d4c0a857
+1.13.9:tofu_1.13.9_linux_arm.tar.gz:95fffc917a2e608c5f6e9c359d8840be490c2e26de866dc1c4407418e29a6e9a
+1.13.9:tofu_1.13.9_linux_arm64.tar.gz:5dc196dde75b667e4806d358310ec96742774cd0993c54c1237efee5644b69b8
+1.13.9:tofu_1.13.9_openbsd_amd64.tar.gz:65d9bd7b2498f8ce676aaa400cc54a15e211afca11d29c4e8bea5e369ccde643
+1.13.9:tofu_1.13.9_solaris_amd64.tar.gz:3e28272006c29752d690e2e2739f6152396b7c3649be6d26a9aba710ef7f24bd
+1.13.9:tofu_1.13.9_windows_386.tar.gz:c0cca56aa986926859b90d50f0b7140d28719873af6e9ef137b7b9f15a517bcd
+1.13.9:tofu_1.13.9_windows_amd64.tar.gz:e0772c2fb51e68b58f8dad47452ae965478b696cfa4c42054b1da5b7538df4ef
+1.13.9:tofu_1.13.9_windows_arm64.tar.gz:a0cefa48f19686387fa319de64a352689717b66a5a060c9602b1aab8fc1acaac"
 
 # Find embedded checksum for a given version and filename
 find_embedded_checksum() {
@@ -515,7 +529,7 @@ parse_args() {
     esac
   done
   shift $((OPTIND - 1))
-  TAG="${1:-v1.13.8}"
+  TAG="${1:-v1.13.9}"
 }
 tag_to_version() {
   if [ "$TAG" = "latest" ]; then
