@@ -14,7 +14,7 @@ Usage: $this [-b bindir] [-d] [-q] [-n] [tag]
   -n turns on dry run mode
    [tag] is a tag from
    https://github.com/cli/cli/releases
-   If tag is missing, then v2.105.0 will be used.
+   If tag is missing, then v2.108.0 will be used.
 
 Environment variables:
   BINSTALLER_NO_PROGRESS=1   Disable progress indicators
@@ -446,6 +446,15 @@ EMBEDDED_CHECKSUMS="
 2.105.0:gh_2.105.0_windows_386.zip:df02ca46a6655ffa0dd6d2f6d1387d1ebff63ab05272ff76301246925f67b8c7
 2.105.0:gh_2.105.0_windows_amd64.zip:8813a72c899900afaa10e3fec8fbc64b908c89dbfe837e95ed2fa500fc140627
 2.105.0:gh_2.105.0_windows_arm64.zip:5282a09c7757210c6e2dfb11a56b11e14e646df9b3b6a49f155465f5f881c3b7
+2.108.0:gh_2.108.0_linux_386.tar.gz:d49bb99ea094b012a1581b318b393c405cca8ff6e3b7f062cfe5678b8bd7ecaf
+2.108.0:gh_2.108.0_linux_amd64.tar.gz:09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e
+2.108.0:gh_2.108.0_linux_arm64.tar.gz:46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02
+2.108.0:gh_2.108.0_linux_armv6.tar.gz:f29480e946c6db6033b9da3ef9e335a123047db7f8b5093b01a742801d876460
+2.108.0:gh_2.108.0_macOS_amd64.zip:6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4
+2.108.0:gh_2.108.0_macOS_arm64.zip:1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509
+2.108.0:gh_2.108.0_windows_386.zip:98b271472aad678952b86dae3dc9a564b0f9699e1d9d43f48977e35c8407f47d
+2.108.0:gh_2.108.0_windows_amd64.zip:fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7
+2.108.0:gh_2.108.0_windows_arm64.zip:b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e
 2.92.0:gh_2.92.0_linux_386.tar.gz:65320dc8465c424fd3ae0a114a9753e815db89436ee2d0921641f30705af691d
 2.92.0:gh_2.92.0_linux_amd64.tar.gz:b57848131bdf0c229cd35e1f2a51aa718199858b2e728410b37e89a428943ec4
 2.92.0:gh_2.92.0_linux_arm64.tar.gz:c2248526dd0160c08d3fccca2332c3c1a07c15a78b23978e77735f1b5a18cfee
@@ -503,7 +512,7 @@ parse_args() {
     esac
   done
   shift $((OPTIND - 1))
-  TAG="${1:-v2.105.0}"
+  TAG="${1:-v2.108.0}"
 }
 tag_to_version() {
   if [ "$TAG" = "latest" ]; then

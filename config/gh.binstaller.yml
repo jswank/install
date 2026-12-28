@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/binary-install/binstaller/main/schema/InstallSpec.json
 schema: v1
 repo: cli/cli
-default_version: v2.105.0 # renovate: datasource=github-releases depName=cli/cli
+default_version: v2.108.0 # renovate: datasource=github-releases depName=cli/cli
 asset:
   template: gh_${VERSION}_${OS}_${ARCH}${EXT}
   default_extension: .zip
@@ -95,6 +95,25 @@ checksums:
         hash: 8813a72c899900afaa10e3fec8fbc64b908c89dbfe837e95ed2fa500fc140627
       - filename: gh_2.105.0_windows_arm64.zip
         hash: 5282a09c7757210c6e2dfb11a56b11e14e646df9b3b6a49f155465f5f881c3b7
+    v2.108.0:
+      - filename: gh_2.108.0_linux_386.tar.gz
+        hash: d49bb99ea094b012a1581b318b393c405cca8ff6e3b7f062cfe5678b8bd7ecaf
+      - filename: gh_2.108.0_linux_amd64.tar.gz
+        hash: 09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e
+      - filename: gh_2.108.0_linux_arm64.tar.gz
+        hash: 46bb1b078dc84ce817b6a14dc1eeb3e1d7c7e6c16f61a84b73ed8a2f4466df02
+      - filename: gh_2.108.0_linux_armv6.tar.gz
+        hash: f29480e946c6db6033b9da3ef9e335a123047db7f8b5093b01a742801d876460
+      - filename: gh_2.108.0_macOS_amd64.zip
+        hash: 6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4
+      - filename: gh_2.108.0_macOS_arm64.zip
+        hash: 1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509
+      - filename: gh_2.108.0_windows_386.zip
+        hash: 98b271472aad678952b86dae3dc9a564b0f9699e1d9d43f48977e35c8407f47d
+      - filename: gh_2.108.0_windows_amd64.zip
+        hash: fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7
+      - filename: gh_2.108.0_windows_arm64.zip
+        hash: b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e
     v2.92.0:
       - filename: gh_2.92.0_linux_386.tar.gz
         hash: 65320dc8465c424fd3ae0a114a9753e815db89436ee2d0921641f30705af691d
