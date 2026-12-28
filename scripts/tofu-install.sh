@@ -14,7 +14,7 @@ Usage: $this [-b bindir] [-d] [-q] [-n] [tag]
   -n turns on dry run mode
    [tag] is a tag from
    https://github.com/opentofu/opentofu/releases
-   If tag is missing, then v1.13.9 will be used.
+   If tag is missing, then v1.13.12 will be used.
 
 Environment variables:
   BINSTALLER_NO_PROGRESS=1   Disable progress indicators
@@ -480,6 +480,20 @@ EMBEDDED_CHECKSUMS="
 1.12.6:tofu_1.12.6_solaris_amd64.tar.gz:7831cebe38c487f5f8998868f1566dba05f0f56ee76d0b5b0d71d523cd5c3023
 1.12.6:tofu_1.12.6_windows_386.tar.gz:fed3bff9c96fbd25f567b103d1872466213e8381f328d62b9ac2c87c182873a9
 1.12.6:tofu_1.12.6_windows_amd64.tar.gz:bcbcd9ca744af6c4053e2d5e75dae79ff33ad7dc38d45e1233e693d096284538
+1.13.12:tofu_1.13.12_darwin_amd64.tar.gz:b6c95b9491f2c724a9a74c654e71a627a3a81a347543733f47bc2c9bce7e51ac
+1.13.12:tofu_1.13.12_darwin_arm64.tar.gz:12f61c1179823f2026f62c98c47bbb1a877e6a0b31a895adb864ede393dab655
+1.13.12:tofu_1.13.12_freebsd_386.tar.gz:03b0b3a6e1178907cbfde75b0721f3f729b323d96416fefb40fad1f2ca0dd75e
+1.13.12:tofu_1.13.12_freebsd_amd64.tar.gz:5b4d844408638b85f72824b249c1e121a8182150126e2c929c3746c100586fef
+1.13.12:tofu_1.13.12_freebsd_arm.tar.gz:0f4ecfa7aae4d30f621a0079126e0286dc806cf164f1d2af313d939a2761adb5
+1.13.12:tofu_1.13.12_linux_386.tar.gz:83253b3e8b0358a911df4e5f1f2012dcb0ba0c80dde4c38551bc703bcf4697d7
+1.13.12:tofu_1.13.12_linux_amd64.tar.gz:febcebe26ebe2929634b30af516666aa37ca41a96d327c05282180e3f135eaa7
+1.13.12:tofu_1.13.12_linux_arm.tar.gz:c474602be328f4a5e677917e8f4fd2927c5e5e6c2f593e83e9bf164ebdbf74dd
+1.13.12:tofu_1.13.12_linux_arm64.tar.gz:527353c62e14b9204064511e0b41edf01891e920f4ae916bf729513ac850ddc1
+1.13.12:tofu_1.13.12_openbsd_amd64.tar.gz:b04b581de7bf0c22b8ded3f9d31c4cd7aa44008698963dc24233ea35986558f3
+1.13.12:tofu_1.13.12_solaris_amd64.tar.gz:f8544b1977db9788f42fe082529056228cbd3fa8d5e9cf4666dad531b6a84af6
+1.13.12:tofu_1.13.12_windows_386.tar.gz:3cfd039ad11f3db139f95af63ba3a2ffd94fda21dd7206549df2b0bd2db59dbb
+1.13.12:tofu_1.13.12_windows_amd64.tar.gz:671e55548bfb619793a1bc0f52c01f0f040a7c48696de4d973689871f429e5b9
+1.13.12:tofu_1.13.12_windows_arm64.tar.gz:d3b3a31a9f20fa4fcbdfb0c2cd3b17dea28d4bdc29d13e460e4e8649a10e0cc4
 1.13.8:tofu_1.13.8_darwin_amd64.tar.gz:1e829e672127cef6c712496adb161c22d5b85775a96f3ae1b3749151ea55e9fb
 1.13.8:tofu_1.13.8_darwin_arm64.tar.gz:dc53f79995cb235a3f68e87d3856f37179a091a9c75ff4eaf1d5ebf0006e4cf4
 1.13.8:tofu_1.13.8_freebsd_386.tar.gz:a4b241e80e6d6a4e0a5f2e8ae9a39d76291a4b07155399a8c7303ba3fcb86e43
@@ -529,7 +543,7 @@ parse_args() {
     esac
   done
   shift $((OPTIND - 1))
-  TAG="${1:-v1.13.9}"
+  TAG="${1:-v1.13.12}"
 }
 tag_to_version() {
   if [ "$TAG" = "latest" ]; then
