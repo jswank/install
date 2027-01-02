@@ -42,6 +42,7 @@ task install-trufflehog
 | [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go) | ekalinin/github-markdown-toc.go | `curl -sSL https://jswank.github.io/install/gh-md-toc-install.sh \| bash` |
 | [gh-pmu](https://github.com/rubrical-studios/gh-pmu) | rubrical-studios/gh-pmu | `curl -sSL https://jswank.github.io/install/gh-pmu-install.sh \| bash` |
 | [opentofu](https://github.com/opentofu/opentofu) | opentofu/opentofu | `curl -sSL https://jswank.github.io/install/opentofu-install.sh \| bash` |
+| [spot](https://github.com/umputun/spot) | umputun/spot | `curl -sSL https://jswank.github.io/install/spot-install.sh \| bash` |
 | [task](https://github.com/go-task/task) | go-task/task | `curl -sSL https://jswank.github.io/install/task-install.sh \| bash` |
 | [tenv](https://github.com/tofuutils/tenv) | tofuutils/tenv | `curl -sSL https://jswank.github.io/install/tenv-install.sh \| bash` |
 | [tflint](https://github.com/terraform-linters/tflint) | terraform-linters/tflint | `curl -sSL https://jswank.github.io/install/tflint-install.sh \| bash` |

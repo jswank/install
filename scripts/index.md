@@ -17,6 +17,7 @@
 | gh | [cli/cli](https://github.com/cli/cli) | `curl -sSL https://jswank.github.io/install/gh-install.sh \| bash` |
 | goose | [aaif-goose/goose](https://github.com/aaif-goose/goose) | `curl -sSL https://jswank.github.io/install/goose-install.sh \| bash` |
 | mise | [jdx/mise](https://github.com/jdx/mise) | `curl -sSL https://jswank.github.io/install/mise-install.sh \| bash` |
+| spot | [umputun/spot](https://github.com/umputun/spot) | `curl -sSL https://jswank.github.io/install/spot-install.sh \| bash` |
 | task | [go-task/task](https://github.com/go-task/task) | `curl -sSL https://jswank.github.io/install/task-install.sh \| bash` |
 | tenv | [tofuutils/tenv](https://github.com/tofuutils/tenv) | `curl -sSL https://jswank.github.io/install/tenv-install.sh \| bash` |
 | tflint | [terraform-linters/tflint](https://github.com/terraform-linters/tflint) | `curl -sSL https://jswank.github.io/install/tflint-install.sh \| bash` |

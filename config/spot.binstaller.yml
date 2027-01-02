@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/binary-install/binstaller/main/schema/InstallSpec.json
+schema: v1
+repo: umputun/spot
+default_version: v1.22.0 # renovate: datasource=github-releases depName=umputun/spot
+asset:
+  template: spot_${TAG}_${OS}_${ARCH}${EXT}
+  default_extension: .tar.gz
+  binaries:
+    - name: spot
+      path: spot
+    - name: spot-secrets
+      path: spot-secrets
+  rules:
+  - when:
+      arch: amd64
+    arch: x86_64
+  - when:
+      os: darwin
+    os: macos
+  - when:
+      os: windows
+    os: win
+  - when:
+      os: windows
+    ext: .zip
+checksums:
+  algorithm: sha256
+  template: spot_${VERSION}_checksums.txt
+  embedded_checksums:
+    v1.22.0:
+    - filename: spot_v1.22.0_linux_arm.tar.gz
+      hash: c6cebb101bb106d5ad7a8aca8748af023699d6b381fa14458249642e0cd260bc
+    - filename: spot_v1.22.0_linux_arm64.tar.gz
+      hash: 0663c975f22c984b6a646da5d179af35e817aa276503eb1c6a3afb8c0ec44816
+    - filename: spot_v1.22.0_linux_x86_64.tar.gz
+      hash: e5b878d1e922a2453433de7e2b4fb8b6a5d0d258afb94b2b8d3684585c315bf7
+    - filename: spot_v1.22.0_macos_arm64.tar.gz
+      hash: 217470de83a02fc68de58d436426e40a004451f07105322418bce7e2f47ad498
+    - filename: spot_v1.22.0_macos_x86_64.tar.gz
+      hash: 14e690e9dff0de89fcf9f8603175934c52908da59f81e8885f30993f03f7b7cc
+    - filename: spot_v1.22.0_win_x86_64.zip
+      hash: 3975c79f64531ff0286bad69452e0f46c9b4031eb96fed27b51af13f121fcce7
